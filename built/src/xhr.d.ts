@@ -1,3 +1,4 @@
+/// <reference types="jquery" preserve="true" />
 /**
  * An class that abstracts away the ability to make an XMLHttpRequest.
  */

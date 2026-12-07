@@ -12,6 +12,8 @@
  * limitations under the License.
  */
 
+/// <reference types="jquery" preserve="true" />
+
 import * as Buffer from 'buffer';
 import {ServerResponse} from 'http';
 import * as Url from 'url';
