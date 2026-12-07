@@ -12,6 +12,8 @@
  * limitations under the License.
  */
 
+/// <reference types="jquery" preserve="true" />
+
 import {AppAuthError} from './errors';
 
 /**
